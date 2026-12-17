@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}{{ etablissement.nom }}{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h1>{{ etablissement.nom }}</h1>
+    <p>Catégorie : {{ etablissement.categorie.nom }}</p>
+    <img class="image" src="{% static 'images/etablissement.jpg' %}" alt="{{ etablissement.nom }}">
+    <p><a href="{% url 'etablissements' %}">← Retour à la liste</a></p>
+</div>
+{% endblock %}

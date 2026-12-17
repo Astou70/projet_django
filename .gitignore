@@ -1,0 +1,8 @@
+#Byete-compiled/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# environnemet
+.venv/
+.env

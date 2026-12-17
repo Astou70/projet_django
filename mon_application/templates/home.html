@@ -1,0 +1,22 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIG Santé Thiès</title>
+    <link rel="stylesheet" type="text/css" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <nav class="navbar">
+        <ul>
+            <li><a href="{% url 'etablissements' %}">Liste des établissements</a></li>
+            <!-- Ajouter d'autres liens de navigation si nécessaire -->
+        </ul>
+    </nav>
+
+    <h1>Bienvenue sur le SIG Santé Thiès</h1>
+    <p>Explorez notre carte interactive pour découvrir les établissements de santé de Thiès</p>
+    <img src="{% static 'images/LOGO.png' %}" alt="Logo du SIG Santé Thiès" style="width: 180px; height: auto;">
+</body>
+</html>
